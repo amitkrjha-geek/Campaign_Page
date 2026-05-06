@@ -1,0 +1,18 @@
+html, body { margin: 0; padding: 0; background: #FAFAFA; }
+* { box-sizing: border-box; }
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  color: #0B1220;
+}
+a { color: inherit; }
+
+/* Responsive desktop/mobile swap. The two trees ship together; CSS toggles
+   visibility at 900px so each design stays pixel-faithful to the prototype. */
+.responsive-desktop { display: block; }
+.responsive-mobile { display: none; }
+
+@media (max-width: 900px) {
+  .responsive-desktop { display: none; }
+  .responsive-mobile { display: block; }
+}
